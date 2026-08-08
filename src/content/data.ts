@@ -152,9 +152,9 @@ export const experiences: Experience[] = [
     company: "Cybertronium",
     logo: "/image/logos/cybertronium_logo.jpg",
     position: "Cybersecurity Consultant (Penetration Tester)",
-    duration: "6mos",
+    duration: "",
     date: "Mar 2026 – Present",
-    description: "Responsible for conducting vulnerability assessment and penetration testing (VAPT) on web applications, mobile applications, networks, and LLM-integrated systems.",
+    description: "",
     current: true,
   },
 ];
@@ -171,7 +171,7 @@ export const educations: Education[] = [
     duration: "4yrs",
     date: "Oct 2022 – Present",
     grade: "First Class Honours",
-    current: true,
+    current: false,
   },
   {
     institution: "Korea Internet and Security Agency (KISA)",
