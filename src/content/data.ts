@@ -151,10 +151,10 @@ export const experiences: Experience[] = [
   {
     company: "Cybertronium",
     logo: "/image/logos/cybertronium_logo.jpg",
-    position: "Penetration Tester Intern",
+    position: "Cybersecurity Consultant (Penetration Tester)",
     duration: "6mos",
     date: "Mar 2026 – Present",
-    description: "Responsible for conducting penetration testing and security assessments on client systems.",
+    description: "Responsible for conducting vulnerability assessment and penetration testing (VAPT) on web applications, mobile applications, networks, and LLM-integrated systems.",
     current: true,
   },
 ];
