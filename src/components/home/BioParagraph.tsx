@@ -1,9 +1,9 @@
 export default function BioParagraph() {
     return (
         <>
-        <p className="block md:hidden py-4 italic !text-gray-500">
+        {/* <p className="block md:hidden py-4 italic !text-gray-500">
             Psst... it looks better on a bigger screen!  
-        </p>
+        </p> */}
         <p className="mb-4">
             I&apos;m a penetration tester at Cybertronium, responsible for conducting security assessments and penetration testing on web, mobile, network, and LLM-based applications.
         </p>
