@@ -169,7 +169,7 @@ export const educations: Education[] = [
     logo: "/image/logos/usim_logo.jpg",
     level: "BCompSc Information Security and Assurance",
     duration: "4yrs",
-    date: "Oct 2022 – Present",
+    date: "Oct 2022 – Oct 2026",
     grade: "First Class Honours",
     current: false,
   },
