@@ -167,6 +167,15 @@ export const educations: Education[] = [
   {
     institution: "Universiti Sains Islam Malaysia (USIM)",
     logo: "/image/logos/usim_logo.jpg",
+    level: "Master of Computing",
+    duration: "",
+    date: "Oct 2026 – Present",
+    grade: "",
+    current: true,
+  },
+  {
+    institution: "Universiti Sains Islam Malaysia (USIM)",
+    logo: "/image/logos/usim_logo.jpg",
     level: "BCompSc Information Security and Assurance",
     duration: "4yrs",
     date: "Oct 2022 – Oct 2026",
@@ -205,6 +214,13 @@ export const educations: Education[] = [
 // =============================================================================
 
 export const certifications: Certification[] = [
+  {
+    title: "Burp Suite Certified Practitioner (BSCP)",
+    issuer: "PortSwigger",
+    link: "https://portswigger.net/web-security/e/c/7bc12f726d1ecab1",
+    date: "2026",
+    badge: "/image/certificates/BSCP.png",
+  },
   {
     title: "Junior Penetration Tester (eJPT)",
     issuer: "INE",
