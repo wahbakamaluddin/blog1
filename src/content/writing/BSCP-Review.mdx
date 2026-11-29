@@ -1,0 +1,66 @@
+---
+title: 'Burp Suite Certified Practitioner (BSCP) Review'
+publishedAt: '2026-11-29'
+summary: 'Burp Suite Certified Practitioner (BSCP) Tips and Review'
+category: 'notes'
+---
+Burp Suite Certified Practitioner is the official web application penetration testing certificate by PortSwigger. I passed it on my second attempt, completing all six stages with one hour left on the clock, whereas I only managed to complete one stage on my first attempt. I’ve listed down my personal tips in the tips section.
+
+![image.png](/image/certificates/BSCP.png)
+
+# My preparation
+
+My preparation was solely based on the PortSwigger Web Security Academy, which took me 5 months to complete all the topics and labs (including the Expert-level labs) while working a full-time job. After that, I spent another week preparing for the exam by solving 5 mystery labs and completing both practice exam. 
+
+For context, when I took this exam, I was 9 months into my penetration tester career and already hold eJPT and CRTA certifications. However, I believe that 99% of my web hacking skills came from the PortSwigger Web Security Academy. To me, the course is enough  to pass the exam.
+
+# Tools i used
+
+- Burp Suite professional
+- Active Scan ++ (extension)
+- Backlash Powered Scanner (extension)
+- Java Deserialization Scanner (extension)
+- Host Header Inchecktion (extension)
+- HTTP Request Smuggler (extension)
+- Hackvertor (extension)
+- SQLMap
+- ysoserial
+
+# The exam structure
+
+BSCP is a practical exam in which we need to exploit two web applications within a 4-hour time limit. Each web application consists of three stages:
+
+1. Initial access - Gain access as a normal user
+2. Privilege escalation - Gain access as the administrator
+3. Exfiltration - Exfiltrate the content of /home/carlos/secret
+
+The stages must be solved in the correct order, and all six stages must be completed  to pass the exam. 
+
+# The exam flow
+
+Before the actual exam, you’ll need to set up the proctoring environment. You need to upload our ID (passport or national ID card) and start both screen and webcam recording. The proctoring platform will detect the number of monitors you have, and you’ll need to share all of them. The platform will continue running throughout the exam. Keep in mind that the proctoring platform only works on Google Chrome, so make sure you have it installed beforehand.
+
+After setting up the proctoring environment, you can start hacking. Once you click on either the App 1 or App 2 button, the 4-hour timer will start. The progress for stages 1 and 2 will be automatically recorded once we gain access as a normal user or an administrator, respectively. For stage 3, you need to submit the contents of `/home/carlos/secret` using the submit button.
+
+Once you’ve completed all six stages, you’ll be redirected to a page to submit your Burp Suite project file in `.zip` format. The proctoring platform will continue running even after you’ve submitted everything. Once you’ve confirmed that the Burp Suite project file has been successfully uploaded (the uploaded file will be displayed on the page), you can close the tab or browser to end the proctoring session.
+
+You’ll then receive an email confirming that you’ve completed the exam and informing you that the verification process may take 3–5 working days. However, in my case, it took less than a day. I took the exam on Sunday night and received my results on Monday evening.
+
+# Tips (in no particular order)
+
+- Prepare and adapt the payloads from the labs beforehand. The exploits will be based on the labs, so make sure you know how to adapt them. For stages 1 and 2, modify the relevant exploits to steal the session cookie. For stage 3, modify them to exfiltrate the contents of `/home/carlos/secret`.
+- PortSwigger stated that the exam is open book, but cheating is not allowed. Based on my experience, you can use AI, but I'm not sure to what extent. I used Gemini to fix my XSS payload and to ask what kind of exploit a request might be associated with. That's all. I'm not sure if using agentic AI is allowed, but I would advice against it.
+- Yes, you need Burp Suite Professional, and yes, you can use the trial version. You can't use your personal email address to register for the trial; you'll need to use either your company or university email address.
+- Based on my experience, there'll only be one active victim per web application. Therefore, there'll only be one exploit that involves stealing a session cookie, either during stage 1 or stage 2. If you've already found it during stage 1, don't bother looking for it in stage 2, and vice versa.
+- Use the *Scan selected insertion point* feature to scan all user inputs. Burp Scanner WILL detect the vulnerability.
+- Use SQLMap for SQL injection. Don't waste your time manually exploiting it. Just let SQLMap do its magic, and while waiting for it, you can proceed with the other app.
+- Use separate project files for each app. The proctoring site will keep running throughout the exam, capturing both your screen and webcam. This can consume a lot of memory, making Burp Suite laggy. So, keep your project files small by having a separate one for each app.
+- When moving between stages, look for newly accessible features and focus on them, as they're most likely what you'll need to exploit.
+- Check out the resources listed below for more in-depth preparation guides.
+
+# Extra resources
+
+- [https://blog.deephacking.tech/en/posts/portswigger-bscp-review/](https://blog.deephacking.tech/en/posts/portswigger-bscp-review/)
+- [https://micahvandeusen.com/blog/burp-suite-certified-practitioner-exam-review/](https://micahvandeusen.com/blog/burp-suite-certified-practitioner-exam-review/)
+- [https://github.com/DingyShark/BurpSuiteCertifiedPractitioner](https://github.com/DingyShark/BurpSuiteCertifiedPractitioner)
+- [github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study](github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study)
