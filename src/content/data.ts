@@ -92,10 +92,11 @@ export interface HomeContent {
 
 export const siteMetadata: SiteMetadata = {
   name: "Wahba Kamaluddin",
-  title: "Wahba Kamaluddin | Cybersecurity Student",
-  description: "Portfolio and blog of Wahba Kamaluddin — cybersecurity student. Exploring web application security, Linux, and more.",
+  title: "Wahba Kamaluddin | Cybersecurity Consultant",
+  description: "Portfolio and blog of Wahba Kamaluddin, a penetration tester at Cybertronium. Writing on web and mobile application security, malware analysis, and certifications.",
   keywords: [
     "cybersecurity",
+    "penetration testing",
     "CTF",
     "web security",
     "web development",

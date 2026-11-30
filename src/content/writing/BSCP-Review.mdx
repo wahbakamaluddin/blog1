@@ -38,7 +38,7 @@ The stages must be solved in the correct order, and all six stages must be compl
 
 # The exam flow
 
-Before the actual exam, you’ll need to set up the proctoring environment. You need to upload our ID (passport or national ID card) and start both screen and webcam recording. The proctoring platform will detect the number of monitors you have, and you’ll need to share all of them. The platform will continue running throughout the exam. Keep in mind that the proctoring platform only works on Google Chrome, so make sure you have it installed beforehand.
+Before the actual exam, you’ll need to set up the proctoring environment. You need to upload your ID (passport or national ID card) and start both screen and webcam recording. The proctoring platform will detect the number of monitors you have, and you’ll need to share all of them. The platform will continue running throughout the exam. Keep in mind that the proctoring platform only works on Google Chrome, so make sure you have it installed beforehand.
 
 After setting up the proctoring environment, you can start hacking. Once you click on either the App 1 or App 2 button, the 4-hour timer will start. The progress for stages 1 and 2 will be automatically recorded once we gain access as a normal user or an administrator, respectively. For stage 3, you need to submit the contents of `/home/carlos/secret` using the submit button.
 
@@ -49,7 +49,7 @@ You’ll then receive an email confirming that you’ve completed the exam and i
 # Tips (in no particular order)
 
 - Prepare and adapt the payloads from the labs beforehand. The exploits will be based on the labs, so make sure you know how to adapt them. For stages 1 and 2, modify the relevant exploits to steal the session cookie. For stage 3, modify them to exfiltrate the contents of `/home/carlos/secret`.
-- PortSwigger stated that the exam is open book, but cheating is not allowed. Based on my experience, you can use AI, but I'm not sure to what extent. I used Gemini to fix my XSS payload and to ask what kind of exploit a request might be associated with. That's all. I'm not sure if using agentic AI is allowed, but I would advice against it.
+- PortSwigger stated that the exam is open book, but cheating is not allowed. Based on my experience, you can use AI, but I'm not sure to what extent. I used Gemini to fix my XSS payload and to ask what kind of exploit a request might be associated with. That's all. I'm not sure if using agentic AI is allowed, but I would advise against it.
 - Yes, you need Burp Suite Professional, and yes, you can use the trial version. You can't use your personal email address to register for the trial; you'll need to use either your company or university email address.
 - Based on my experience, there'll only be one active victim per web application. Therefore, there'll only be one exploit that involves stealing a session cookie, either during stage 1 or stage 2. If you've already found it during stage 1, don't bother looking for it in stage 2, and vice versa.
 - Use the *Scan selected insertion point* feature to scan all user inputs. Burp Scanner WILL detect the vulnerability.
