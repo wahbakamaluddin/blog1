@@ -43,9 +43,9 @@ function formatDate(date: string, includeRelative = false): string {
     formattedDate = 'Today'
   }
 
-  const fullDate = targetDate.toLocaleString('en-us', {
-    month: 'numeric',
+  const fullDate = targetDate.toLocaleDateString('en-GB', {
     day: 'numeric',
+    month: 'numeric',
     year: 'numeric',
   })
 
