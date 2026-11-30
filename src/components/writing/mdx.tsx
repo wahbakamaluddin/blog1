@@ -37,7 +37,7 @@ function Table({ data }: { data: TableData }) {
 function CustomLink({ href, ...props }: React.AnchorHTMLAttributes<HTMLAnchorElement> & { href: string }) {
   if (href.startsWith('/')) {
     return (
-      <Link href={href} {...props}>
+      <Link href={href} {...props} className={typography.link}>
         {props.children}
       </Link>
     )

@@ -60,13 +60,13 @@ export const typography = {
   bodyLarge: 'text-base text-gray-700 dark:text-gray-300',
   
   // Links
-  link: 'text-blue-600 dark:text-blue-500 hover:underline',
+  link: 'text-emerald-700 dark:text-emerald-500 hover:underline',
   
   // Prose content
   prose: {
     paragraph: 'mb-4 leading-7',
-    list: 'mb-4 leading-7 text-sm md:text-base',
-    listItem: 'ml-4 leading-7 text-sm md:text-base',
+    list: 'mb-4 pl-6 leading-7 text-sm md:text-base',
+    listItem: 'pl-1 leading-7 text-sm md:text-base',
   },
 } as const;
 
