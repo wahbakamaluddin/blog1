@@ -4,7 +4,7 @@
 
 // Blog post categories and competitions
 export type Category = 'notes' | 'writeups' | 'general' | 'research';
-// export type Competition = 'htb'|'wargames23' | 'hkcert24' | 'hkcert25' | 'curtinctf25' | 'other';
+export type Competition = 'htb'|'wargames23' | 'hkcert24' | 'hkcert25' | 'curtinctf25' | 'other';
 
 export const categories: { key: Category | 'all'; label: string }[] = [
   { key: 'all', label: 'All' },
