@@ -39,15 +39,17 @@ export default function Page() {
     <section>
       <ClientMotion {...animations.fadeInUp}>
       <h1 className={`md:block hidden ${typography.pageTitle}`}>
-        $Whoami
+        $ whoami
       </h1>
-      <div className="md:hidden block">
+      <div className="md:hidden block mb-8">
           <TopPart />
       </div>
       <div>
         <BioParagraph />
       </div>
-      <SocMedIcons />
+      <div className="md:hidden">
+        <SocMedIcons />
+      </div>
       {/* <div className={themeComponents.sectionSpacing}>
         <Skills />
         </div> */}

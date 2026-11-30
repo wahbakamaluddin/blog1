@@ -5,6 +5,7 @@ import { dmMono, poppins } from "@/src/styles/fonts";
 import "@/src/styles/globals.css";
 import SideNav from "@/src/components/layout/sidenav/sidenav";
 import Breadcrumb from "@/src/components/layout/Breadcrumb";
+import { getBlogPosts } from "@/src/lib/post-utils";
 import { ThemeProvider } from "@/src/components/layout/theme/ThemeProvider";
 import { layout } from "@/src/styles/theme";
 
@@ -19,6 +20,10 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const postTitles = Object.fromEntries(
+    getBlogPosts().map((post) => [`/writing/${post.slug}`, post.metadata.title])
+  );
+
   return (
     <html lang="en" suppressHydrationWarning>
       <body
@@ -33,7 +38,7 @@ export default function RootLayout({
             </div>
             <div className={layout.mainArea}>
               <div className={layout.contentContainer}>
-                <Breadcrumb />
+                <Breadcrumb titles={postTitles} />
                 {children}      
               </div>
             </div>

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-export default function Breadcrumb() {
+export default function Breadcrumb({ titles = {} }: { titles?: Record<string, string> }) {
   const pathname = usePathname();
 
   // Don't show breadcrumb on home page
@@ -17,8 +17,8 @@ export default function Breadcrumb() {
     const href = "/" + segments.slice(0, index + 1).join("/");
     const isLast = index === segments.length - 1;
 
-    // Format the segment for display (replace hyphens with spaces, capitalize)
-    const label = segment === "" ? "home" : segment;
+    // Post pages show the post title; other segments show as-is
+    const label = titles[href] ?? segment;
 
     return {
       href,

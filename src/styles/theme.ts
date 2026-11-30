@@ -139,7 +139,7 @@ export const animations = {
 
 export const layout = {
   // Main content container
-  contentContainer: 'max-w-2xl mx-auto my-32 p-2',
+  contentContainer: 'max-w-2xl mx-auto my-12 px-4 py-2 md:my-32 md:p-2',
   
   // Sidebar
   sidebar: 'md:w-1/4 h-screen overflow-hidden border-r border-gray-200 dark:border-gray-700',
