@@ -5,6 +5,7 @@ import { dmMono, poppins } from "@/src/styles/fonts";
 import "@/src/styles/globals.css";
 import SideNav from "@/src/components/layout/sidenav/sidenav";
 import Breadcrumb from "@/src/components/layout/Breadcrumb";
+import MobileTopBar from "@/src/components/layout/MobileTopBar";
 import { getBlogPosts } from "@/src/lib/post-utils";
 import { ThemeProvider } from "@/src/components/layout/theme/ThemeProvider";
 import { layout } from "@/src/styles/theme";
@@ -31,8 +32,9 @@ export default function RootLayout({
       >
         <ThemeProvider>
           <div 
-            className="flex h-screen md:flex-row bg-neutral-100/50 dark:bg-black/20 text-gray-900 dark:text-gray-100 dot-pattern"
+            className="flex flex-col h-screen md:flex-row bg-neutral-100/50 dark:bg-black/20 text-gray-900 dark:text-gray-100 dot-pattern"
           >
+            <MobileTopBar />
             <div className={layout.sidebar}>
               <SideNav />
             </div>

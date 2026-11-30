@@ -139,13 +139,13 @@ export const animations = {
 
 export const layout = {
   // Main content container
-  contentContainer: 'max-w-2xl mx-auto my-12 px-4 py-2 md:my-32 md:p-2',
+  contentContainer: 'max-w-2xl mx-auto my-8 px-4 py-2 md:my-32 md:p-2',
   
   // Sidebar
-  sidebar: 'md:w-1/4 h-screen overflow-hidden border-r border-gray-200 dark:border-gray-700',
+  sidebar: 'hidden md:block md:w-1/4 h-screen overflow-hidden border-r border-gray-200 dark:border-gray-700',
   
   // Main area
-  mainArea: 'w-full md:w-3/4 overflow-y-auto',
+  mainArea: 'w-full flex-1 min-h-0 md:w-3/4 md:flex-none overflow-y-auto',
   
   // Flex layouts
   flexCenter: 'flex items-center justify-center',

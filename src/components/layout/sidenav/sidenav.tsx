@@ -11,14 +11,6 @@ export default function SideNav() {
         {...animations.fadeInUp}
         className="h-full"
         >
-            <div className="flex flex-col justify-center items-center md:hidden h-full">
-                <div>
-                    <NavLinks />
-                </div>
-                <div className="mt-4">
-                    <ThemeToggle />
-                </div>
-            </div>
             <div className="hidden md:flex relative flex-col h-full items-center p-4">
                 <div className="absolute top-4 right-4">
                     <ThemeToggle />
