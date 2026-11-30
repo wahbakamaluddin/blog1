@@ -11,7 +11,7 @@ import { animations, typography, components as themeComponents } from "@/src/sty
 import { siteMetadata } from "@/src/content/data";
 
 export const metadata: Metadata = {
-  title: siteMetadata.name,  
+  title: siteMetadata.title,
   description: siteMetadata.description,
   keywords: siteMetadata.keywords,
   authors: [{ name: siteMetadata.author }],
