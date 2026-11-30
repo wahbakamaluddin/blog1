@@ -11,7 +11,7 @@ export default function Certifications() {
   return (
     <section className={themeComponents.section}>
       <h2 className={typography.sectionHeading}>
-        CERTIFICATE
+        CERTIFICATIONS
       </h2>
       
       <div className="grid gap-4">
