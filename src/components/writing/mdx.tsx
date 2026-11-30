@@ -114,9 +114,9 @@ function Code({ children, ...props }: { children: string } & React.HTMLAttribute
       <div className="w-full max-w-full overflow-x-hidden">
         <pre className="w-full max-w-full min-w-0 overflow-x-auto overflow-y-hidden p-4">
           <code
-            className="block min-w-0 whitespace-pre font-mono text-xs leading-5 text-neutral-900 dark:text-neutral-100 sm:text-sm sm:leading-6"
-            dangerouslySetInnerHTML={{ __html: codeHTML }}
             {...props}
+            className={`${props.className ?? ''} block min-w-0 whitespace-pre font-mono text-xs leading-5 text-neutral-900 dark:text-neutral-100 sm:text-sm sm:leading-6`}
+            dangerouslySetInnerHTML={{ __html: codeHTML }}
           />
         </pre>
       </div>

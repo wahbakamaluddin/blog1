@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
-import { poppins } from "@/src/styles/fonts";
+import { dmMono, poppins } from "@/src/styles/fonts";
 import "@/src/styles/globals.css";
 import SideNav from "@/src/components/layout/sidenav/sidenav";
 import Breadcrumb from "@/src/components/layout/Breadcrumb";
@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${poppins.className} antialiased`} 
+        className={`${poppins.className} ${dmMono.variable} antialiased`} 
       >
         <ThemeProvider>
           <div 

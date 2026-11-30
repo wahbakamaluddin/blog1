@@ -7,5 +7,6 @@ export const poppins = Poppins({
 
 export const dmMono = DM_Mono({
     subsets: ['latin'],
-    weight: ['400'],
+    weight: ['400', '500'],
+    variable: '--font-dm-mono',
 });
